@@ -20,7 +20,7 @@ OS2Version: 3
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1277020711
-ModificationTime: 1633006226
+ModificationTime: 1768507329
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -3938,18 +3938,17 @@ EndShort
 LangName: 1033 "" "" "Regular" "Ascender - Liberation Mono" "" "Version 2.1.5" "" "Liberation is a trademark of Red Hat, Inc. registered in U.S. Patent and Trademark Office and certain other jurisdictions." "Ascender Corporation" "Steve Matteson" "Based on Cousine, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Courier New+ISIA. Cousine offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms." "http://www.ascendercorp.com/" "http://www.ascendercorp.com/typedesigners.html" "Licensed under the SIL Open Font License, Version 1.1" "http://scripts.sil.org/OFL"
 GaspTable: 3 8 2 17 1 65535 3 0
 Encoding: UnicodeBmp
-Compacted: 1
 UnicodeInterp: none
 NameList: Adobe Glyph List
 DisplaySize: -36
 AntiAlias: 1
 FitToEm: 1
-WinInfo: 1581 51 17
+WinInfo: 7956 51 17
 BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 0 629248 314624 209749 553984 -1048576 209749 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
 AnchorClass2: "bottom-right" "'mark' Mark Positioning lookup 22-1" "top-right" "'mark' Mark Positioning lookup 22-1" "top" "'mark' Mark Positioning lookup 22-1" "bottom" "'mark' Mark Positioning lookup 22-1" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 0 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 2 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 9 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 10 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-10" "Mark to base attachment lookup 15 subtable" "Anchor-11" "Mark to base attachment lookup 16 subtable" "Anchor-12" "Mark to base attachment lookup 17 subtable" "Anchor-13" "Mark to base attachment lookup 18 subtable"
-BeginChars: 65654 2423
+BeginChars: 65654 2424
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -170574,7 +170573,7 @@ LayerCount: 2
 Fore
 SplineSet
 616 141.40625 m 13,0,1
- 616 1013.59375 l 21,2,3
+ 616 141.40625 616 141.40625 616 1013.59375 c 21,2,3
  728.329101562 1013.33203125 728.329101562 1013.33203125 834.280273438 954.690429688 c 4,4,5
  940.705078125 895.78515625 940.705078125 895.78515625 995.650390625 790.349609375 c 132,-1,6
  1050.59472656 684.915039062 1050.59472656 684.915039062 1050.59472656 577.995117188 c 4,7,8
@@ -170604,7 +170603,7 @@ LayerCount: 2
 Fore
 SplineSet
 613 141.406271177 m 13,0,1
- 613 1013.59355882 l 17,2,3
+ 613 141.406271177 613 141.406271177 613 1013.59355882 c 17,2,3
  500.670680011 1013.33245806 500.670680011 1013.33245806 394.719726562 954.690429688 c 0,4,5
  288.294921875 895.78515625 288.294921875 895.78515625 233.349609375 790.349609375 c 128,-1,6
  178.405273438 684.915039062 178.405273438 684.915039062 178.405273438 577.995117188 c 0,7,8
@@ -170634,7 +170633,7 @@ LayerCount: 2
 Fore
 SplineSet
 178.40625 579 m 13,0,1
- 1050.59375 579 l 21,2,3
+ 178.40625 579 178.40625 579 1050.59375 579 c 21,2,3
  1050.33203125 691.329101562 1050.33203125 691.329101562 991.690429688 797.280273438 c 4,4,5
  932.78515625 903.705078125 932.78515625 903.705078125 827.349609375 958.650390625 c 132,-1,6
  721.915039062 1013.59472656 721.915039062 1013.59472656 614.995117188 1013.59472656 c 4,7,8
@@ -170664,7 +170663,7 @@ LayerCount: 2
 Fore
 SplineSet
 1050.59375 576 m 13,0,1
- 178.40625 576 l 21,2,3
+ 1050.59375 576 1050.59375 576 178.40625 576 c 21,2,3
  178.66796875 463.670898438 178.66796875 463.670898438 237.309570312 357.719726562 c 4,4,5
  296.21484375 251.294921875 296.21484375 251.294921875 401.650390625 196.349609375 c 132,-1,6
  507.084960938 141.405273438 507.084960938 141.405273438 614.004882812 141.405273438 c 4,7,8
@@ -170694,7 +170693,7 @@ LayerCount: 2
 Fore
 SplineSet
 1050.59376253 577 m 9,0,1
- 608 576 l 29,2,3
+ 1050.59376253 577 1050.59376253 577 608 576 c 29,2,3
  610 795 610 795 612 1013.59007711 c 1,4,5
  500 1013 500 1013 394.719726562 954.690429688 c 0,6,7
  288 896 288 896 233.349609375 790.349609375 c 0,8,9
@@ -170727,7 +170726,7 @@ LayerCount: 2
 Fore
 SplineSet
 178.525625102 588 m 9,0,1
- 616 589 l 29,2,3
+ 178.525625102 588 178.525625102 588 616 589 c 29,2,3
  614 801 614 801 612 1013.59007711 c 1,4,5
  500 1013 500 1013 394.719726562 954.690429688 c 0,6,7
  288 896 288 896 233.349609375 790.349609375 c 0,8,9
@@ -170760,7 +170759,7 @@ SplineSet
  404 686 404 686 459.5 792.5 c 132,-1,6
  515 899 515 899 622.5 958.5 c 4,7,8
  728.11328125 1016.95605469 728.11328125 1016.95605469 840 1017.98144531 c 13,9,10
- 839 137.024414062 l 21,0,1
+ 840 1017.98144531 840 1017.98144531 839 137.024414062 c 21,0,1
 EndSplineSet
 EndChar
 
@@ -172711,6 +172710,21 @@ SplineSet
  652.400390625 952.799804688 652.400390625 952.799804688 692.900390625 973.5 c 132,-1,34
  733.400390625 994.200195312 733.400390625 994.200195312 756.799804688 1031.09960938 c 132,-1,35
  780.200195312 1068 780.200195312 1068 780.200195312 1114.20019531 c 4,23,24
+EndSplineSet
+EndChar
+
+StartChar: uni2011
+Encoding: 8209 8209 2423
+Width: 1229
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+334 464 m 1,0,-1
+ 334 624 l 1,1,-1
+ 894 624 l 1,2,-1
+ 894 464 l 1,3,-1
+ 334 464 l 1,0,-1
 EndSplineSet
 EndChar
 EndChars

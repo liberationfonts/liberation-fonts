@@ -20,7 +20,7 @@ OS2Version: 3
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1277743413
-ModificationTime: 1632992274
+ModificationTime: 1768507736
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -3797,14 +3797,13 @@ EndShort
 LangName: 1033 "" "" "" "Ascender - Liberation Sans" "" "Version 2.1.5" "" "Liberation is a trademark of Red Hat, Inc. registered in U.S. Patent and Trademark Office and certain other jurisdictions." "Ascender Corporation" "Steve Matteson" "Based on Arimo, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Arial+ISIA. Arimo offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms." "http://www.ascendercorp.com/" "http://www.ascendercorp.com/typedesigners.html" "Licensed under the SIL Open Font License, Version 1.1" "http://scripts.sil.org/OFL"
 GaspTable: 3 8 2 17 1 65535 3 0
 Encoding: UnicodeBmp
-Compacted: 1
 UnicodeInterp: none
 NameList: Adobe Glyph List
 DisplaySize: -36
 AntiAlias: 1
 FitToEm: 1
 WidthSeparation: 307
-WinInfo: 1428 51 17
+WinInfo: 7905 51 17
 BeginPrivate: 0
 EndPrivate
 Grid
@@ -4055,7 +4054,7 @@ Grid
  -4580.13867188 -146.625976562 -4541.1953125 -163.102539062 -4490.97558594 -163.102539062 c 0
 EndSplineSet
 AnchorClass2: "Anchor23" "mkmkMarktoMarklookup27 subtable" "Anchor22" "mkmkMarktoMarklookup26 subtable" "Anchor21" "markMarkPositioninglookup25 subtable" "Anchor20" "markMarkPositioninglookup24 subtable" "Anchor19" "markMarkPositioninglookup23 subtable" "Anchor18" "markMarkPositioninglookup23 subtable" "Anchor17" "markMarkPositioninglookup22 subtable" "Anchor16" "markMarkPositioninglookup22 subtable" "Anchor15" "markMarkPositioninglookup21 subtable" "Anchor14" "markMarkPositioninglookup20 subtable" "Anchor13" "markMarkPositioninglookup19 subtable" "Anchor12" "markMarkPositioninglookup18 subtable" "Anchor11" "markMarkPositioninglookup18 subtable" "Anchor10" "markMarkPositioninglookup18 subtable" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 12 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 13 subtable" "Anchor-24" "Mark to base attachment lookup 29 subtable" "Anchor-25" "Mark to base attachment lookup 30 subtable" "Anchor-26" "Mark to base attachment lookup 31 subtable" "Anchor-27" "Mark to base attachment lookup 32 subtable"
-BeginChars: 65831 2622
+BeginChars: 65831 2623
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -193323,7 +193322,7 @@ LayerCount: 2
 Fore
 SplineSet
 1054.59376253 577 m 13,0,1
- 617 576 l 29,2,3
+ 1054.59376253 577 1054.59376253 577 617 576 c 29,2,3
  617 794 617 794 617 1013.59355882 c 5,4,5
  505 1013 505 1013 398.719726562 954.690429688 c 4,6,7
  292 896 292 896 237.349609375 790.349609375 c 4,8,9
@@ -193357,8 +193356,8 @@ LayerCount: 2
 Fore
 SplineSet
 182.410103806 580 m 13,0,1
- 620 582 l 29,2,3
- 617 1013.59355882 l 5,4,5
+ 182.410103806 580 182.410103806 580 620 582 c 29,2,3
+ 620 582 620 582 617 1013.59355882 c 5,4,5
  505 1013 505 1013 398.719726562 954.690429688 c 4,6,7
  292 896 292 896 237.349609375 790.349609375 c 4,8,9
  183 686 183 686 182.410103806 580 c 13,0,1
@@ -193391,7 +193390,7 @@ SplineSet
  402 686 402 686 457.5 792.5 c 132,-1,6
  513 899 513 899 620.5 958.5 c 4,7,8
  727.056640625 1017.47753906 727.056640625 1017.47753906 840 1017.99511719 c 13,9,10
- 837 137.024414062 l 21,0,1
+ 840 1017.99511719 840 1017.99511719 837 137.024414062 c 21,0,1
 EndSplineSet
 EndChar
 
@@ -194184,6 +194183,21 @@ SplineSet
  373 901 373 901 443.5 901 c 132,-1,32
  514 901 514 901 571.5 933.5 c 132,-1,23
  629 966 629 966 659 1020 c 132,-1,24
+EndSplineSet
+EndChar
+
+StartChar: uni2011
+Encoding: 8209 8209 2622
+Width: 682
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 464 m 1,0,-1
+ 136 624 l 1,1,-1
+ 636 624 l 1,2,-1
+ 605 464 l 1,3,-1
+ 105 464 l 1,0,-1
 EndSplineSet
 EndChar
 EndChars

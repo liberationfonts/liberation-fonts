@@ -20,7 +20,7 @@ OS2Version: 3
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1276856602
-ModificationTime: 1632992662
+ModificationTime: 1768507798
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -3521,11 +3521,11 @@ GaspTable: 3 8 2 17 1 65535 3 0
 Encoding: UnicodeBmp
 UnicodeInterp: none
 NameList: Adobe Glyph List
-DisplaySize: -24
+DisplaySize: -36
 AntiAlias: 1
 FitToEm: 1
 WidthSeparation: 307
-WinInfo: 8208 76 22
+WinInfo: 7332 52 22
 BeginPrivate: 0
 EndPrivate
 Grid
@@ -3756,7 +3756,7 @@ Grid
  -3632.74316406 34.7158203125 -3617.11230469 118.381835938 -3617.11230469 231.217773438 c 0
 EndSplineSet
 AnchorClass2: "Anchor24" "mkmkMarktoMarklookup28 subtable" "Anchor23" "mkmkMarktoMarklookup27 subtable" "Anchor22" "Marktobaseattachmentlookup26 subtable" "Anchor21" "markMarkPositioninglookup25 subtable" "Anchor20" "markMarkPositioninglookup24 subtable" "Anchor19" "markMarkPositioninglookup23 subtable" "Anchor18" "markMarkPositioninglookup23 subtable" "Anchor17" "markMarkPositioninglookup22 subtable" "Anchor16" "markMarkPositioninglookup22 subtable" "Anchor15" "markMarkPositioninglookup21 subtable" "Anchor14" "markMarkPositioninglookup20 subtable" "Anchor13" "markMarkPositioninglookup19 subtable" "Anchor12" "markMarkPositioninglookup18 subtable" "Anchor11" "markMarkPositioninglookup18 subtable" "Anchor10" "markMarkPositioninglookup18 subtable" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 12 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 13 subtable" "Anchor-25" "Mark to base attachment lookup 30 subtable" "Anchor-26" "Mark to base attachment lookup 31 subtable" "Anchor-27" "Mark to base attachment lookup 32 subtable" "Anchor-28" "Mark to base attachment lookup 33 subtable"
-BeginChars: 65829 2620
+BeginChars: 65829 2621
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -195825,7 +195825,7 @@ LayerCount: 2
 Fore
 SplineSet
 620 1013.59375 m 13,0,1
- 620 141.40625 l 21,2,3
+ 620 1013.59375 620 1013.59375 620 141.40625 c 21,2,3
  732.329101562 141.66796875 732.329101562 141.66796875 838.280273438 200.309570312 c 4,4,5
  944.705078125 259.21484375 944.705078125 259.21484375 999.650390625 364.650390625 c 132,-1,6
  1054.59472656 470.084960938 1054.59472656 470.084960938 1054.59472656 577.004882812 c 4,7,8
@@ -195856,7 +195856,7 @@ LayerCount: 2
 Fore
 SplineSet
 617 141.406271177 m 13,0,1
- 617 1013.59355882 l 17,2,3
+ 617 141.406271177 617 141.406271177 617 1013.59355882 c 17,2,3
  504.670680011 1013.33245806 504.670680011 1013.33245806 398.719726562 954.690429688 c 0,4,5
  292.294921875 895.78515625 292.294921875 895.78515625 237.349609375 790.349609375 c 128,-1,6
  182.405273438 684.915039062 182.405273438 684.915039062 182.405273438 577.995117188 c 0,7,8
@@ -195887,7 +195887,7 @@ LayerCount: 2
 Fore
 SplineSet
 182.40625 579 m 13,0,1
- 1054.59375 579 l 21,2,3
+ 182.40625 579 182.40625 579 1054.59375 579 c 21,2,3
  1054.33203125 691.329101562 1054.33203125 691.329101562 995.690429688 797.280273438 c 4,4,5
  936.78515625 903.705078125 936.78515625 903.705078125 831.349609375 958.650390625 c 132,-1,6
  725.915039062 1013.59472656 725.915039062 1013.59472656 618.995117188 1013.59472656 c 4,7,8
@@ -195918,7 +195918,7 @@ LayerCount: 2
 Fore
 SplineSet
 1054.59375 576 m 13,0,1
- 182.40625 576 l 21,2,3
+ 1054.59375 576 1054.59375 576 182.40625 576 c 21,2,3
  182.66796875 463.670898438 182.66796875 463.670898438 241.309570312 357.719726562 c 4,4,5
  300.21484375 251.294921875 300.21484375 251.294921875 405.650390625 196.349609375 c 132,-1,6
  511.084960938 141.405273438 511.084960938 141.405273438 618.004882812 141.405273438 c 4,7,8
@@ -195949,7 +195949,7 @@ LayerCount: 2
 Fore
 SplineSet
 1054.59376253 577 m 9,0,1
- 617 575 l 29,2,-1
+ 1054.59376253 577 1054.59376253 577 617 575 c 29,2,-1
  617 1013.59355882 l 1,3,4
  505 1013 505 1013 398.719726562 954.690429688 c 0,5,6
  292 896 292 896 237.349609375 790.349609375 c 0,7,8
@@ -195982,7 +195982,7 @@ LayerCount: 2
 Fore
 SplineSet
 182.40648684 579 m 13,0,1
- 619 579 l 29,2,-1
+ 182.40648684 579 182.40648684 579 619 579 c 29,2,-1
  617 1013.59355882 l 5,3,4
  505 1013 505 1013 398.719726562 954.690429688 c 4,5,6
  292 896 292 896 237.349609375 790.349609375 c 4,7,8
@@ -196795,6 +196795,21 @@ SplineSet
  481 884 481 884 523 904 c 4,28,29
  614 948 614 948 614 1046.5 c 132,-1,21
  614 1145 614 1145 564.5 1205 c 132,-1,22
+EndSplineSet
+EndChar
+
+StartChar: uni2011
+Encoding: 8209 8209 2620
+Width: 682
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+91 464 m 1,0,-1
+ 91 624 l 1,1,-1
+ 591 624 l 1,2,-1
+ 591 464 l 1,3,-1
+ 91 464 l 1,0,-1
 EndSplineSet
 EndChar
 EndChars

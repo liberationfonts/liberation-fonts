@@ -20,7 +20,7 @@ OS2Version: 3
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1123398000
-ModificationTime: 1633007095
+ModificationTime: 1768507857
 PfmFamily: 17
 TTFWeight: 700
 TTFWidth: 5
@@ -3479,17 +3479,16 @@ EndShort
 LangName: 1033 "" "" "" "Ascender - Liberation Serif" "" "Version 2.1.5" "" "Liberation is a trademark of Red Hat, Inc. registered in U.S. Patent and Trademark Office and certain other jurisdictions." "Ascender Corporation" "Steve Matteson" "Based on Tinos, which was designed by Steve Matteson as an innovative, refreshing serif design that is metrically compatible with Times New Roman+ISIA. Tinos offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms." "http://www.ascendercorp.com/" "http://www.ascendercorp.com/typedesigners.html" "Licensed under the SIL Open Font License, Version 1.1" "http://scripts.sil.org/OFL"
 GaspTable: 3 8 2 13 1 65535 3 0
 Encoding: UnicodeBmp
-Compacted: 1
 UnicodeInterp: none
 NameList: Adobe Glyph List
 DisplaySize: -36
 AntiAlias: 1
 FitToEm: 1
-WinInfo: 1734 51 17
+WinInfo: 7854 51 19
 BeginPrivate: 0
 EndPrivate
 AnchorClass2: "bottom-right" "'mark' Mark Positioning lookup 25-1" "top-right" "'mark' Mark Positioning lookup 25-1" "top" "'mark' Mark Positioning lookup 25-1" "bottom" "'mark' Mark Positioning lookup 25-1" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 0 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 2 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 10 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 12 subtable" "Anchor-10" "Mark to base attachment lookup 18 subtable" "Anchor-11" "Mark to base attachment lookup 19 subtable" "Anchor-12" "Mark to base attachment lookup 20 subtable" "Anchor-13" "Mark to base attachment lookup 21 subtable"
-BeginChars: 65816 2601
+BeginChars: 65816 2602
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -34066,7 +34065,7 @@ StartChar: onequarter
 Encoding: 188 188 240
 Width: 1536
 GlyphClass: 2
-Flags: HW
+Flags: W
 TtInstrs:
 NPUSHB
  17
@@ -34107,7 +34106,7 @@ StartChar: threequarters
 Encoding: 190 190 241
 Width: 1536
 GlyphClass: 2
-Flags: HW
+Flags: W
 TtInstrs:
 NPUSHB
  15
@@ -50605,7 +50604,7 @@ StartChar: oneeighth
 Encoding: 8539 8539 486
 Width: 1536
 GlyphClass: 2
-Flags: HW
+Flags: W
 TtInstrs:
 NPUSHB
  14
@@ -50644,7 +50643,7 @@ StartChar: threeeighths
 Encoding: 8540 8540 487
 Width: 1536
 GlyphClass: 2
-Flags: HW
+Flags: W
 TtInstrs:
 NPUSHB
  16
@@ -50685,7 +50684,7 @@ StartChar: fiveeighths
 Encoding: 8541 8541 488
 Width: 1536
 GlyphClass: 2
-Flags: HW
+Flags: W
 TtInstrs:
 NPUSHB
  16
@@ -50726,7 +50725,7 @@ StartChar: seveneighths
 Encoding: 8542 8542 489
 Width: 1536
 GlyphClass: 2
-Flags: HW
+Flags: W
 TtInstrs:
 NPUSHB
  25
@@ -193061,7 +193060,7 @@ LayerCount: 2
 Fore
 SplineSet
 620 1013.59375 m 13,0,1
- 620 141.40625 l 21,2,3
+ 620 1013.59375 620 1013.59375 620 141.40625 c 21,2,3
  732.329101562 141.66796875 732.329101562 141.66796875 838.280273438 200.309570312 c 4,4,5
  944.705078125 259.21484375 944.705078125 259.21484375 999.650390625 364.650390625 c 132,-1,6
  1054.59472656 470.084960938 1054.59472656 470.084960938 1054.59472656 577.004882812 c 4,7,8
@@ -193092,7 +193091,7 @@ LayerCount: 2
 Fore
 SplineSet
 617 141.406271177 m 13,0,1
- 617 1013.59355882 l 17,2,3
+ 617 141.406271177 617 141.406271177 617 1013.59355882 c 17,2,3
  504.670680011 1013.33245806 504.670680011 1013.33245806 398.719726562 954.690429688 c 0,4,5
  292.294921875 895.78515625 292.294921875 895.78515625 237.349609375 790.349609375 c 128,-1,6
  182.405273438 684.915039062 182.405273438 684.915039062 182.405273438 577.995117188 c 0,7,8
@@ -193123,7 +193122,7 @@ LayerCount: 2
 Fore
 SplineSet
 182.40625 579 m 13,0,1
- 1054.59375 579 l 21,2,3
+ 182.40625 579 182.40625 579 1054.59375 579 c 21,2,3
  1054.33203125 691.329101562 1054.33203125 691.329101562 995.690429688 797.280273438 c 4,4,5
  936.78515625 903.705078125 936.78515625 903.705078125 831.349609375 958.650390625 c 132,-1,6
  725.915039062 1013.59472656 725.915039062 1013.59472656 618.995117188 1013.59472656 c 4,7,8
@@ -193154,7 +193153,7 @@ LayerCount: 2
 Fore
 SplineSet
 1054.59375 576 m 13,0,1
- 182.40625 576 l 21,2,3
+ 1054.59375 576 1054.59375 576 182.40625 576 c 21,2,3
  182.66796875 463.670898438 182.66796875 463.670898438 241.309570312 357.719726562 c 4,4,5
  300.21484375 251.294921875 300.21484375 251.294921875 405.650390625 196.349609375 c 132,-1,6
  511.084960938 141.405273438 511.084960938 141.405273438 618.004882812 141.405273438 c 4,7,8
@@ -193185,7 +193184,7 @@ LayerCount: 2
 Fore
 SplineSet
 1054.59376253 577 m 9,0,1
- 620 574 l 29,2,-1
+ 1054.59376253 577 1054.59376253 577 620 574 c 29,2,-1
  617 1013.59355882 l 1,3,4
  505 1013 505 1013 398.719726562 954.690429688 c 0,5,6
  292 896 292 896 237.349609375 790.349609375 c 0,7,8
@@ -193218,7 +193217,7 @@ LayerCount: 2
 Fore
 SplineSet
 182.40648684 579 m 13,0,1
- 617 579 l 29,2,-1
+ 182.40648684 579 182.40648684 579 617 579 c 29,2,-1
  617 1013.59355882 l 5,3,4
  505 1013 505 1013 398.719726562 954.690429688 c 4,5,6
  292 896 292 896 237.349609375 790.349609375 c 4,7,8
@@ -193252,7 +193251,7 @@ SplineSet
  399 686 399 686 454.5 792.5 c 132,-1,6
  510 899 510 899 617.5 958.5 c 4,7,8
  724.528320312 1017.73925781 724.528320312 1017.73925781 838 1017.99902344 c 13,9,10
- 838 137.000976562 l 21,0,1
+ 838 1017.99902344 838 1017.99902344 838 137.000976562 c 21,0,1
 EndSplineSet
 EndChar
 
@@ -194514,6 +194513,21 @@ SplineSet
  398.799804688 1115 398.799804688 1115 378.099609375 1202.59960938 c 132,-1,33
  357.400390625 1290.20019531 357.400390625 1290.20019531 305.200195312 1290.20019531 c 4,34,35
  215.200195312 1290.20019531 215.200195312 1290.20019531 215.200195312 1094 c 4,26,27
+EndSplineSet
+EndChar
+
+StartChar: uni2011
+Encoding: 8209 8209 2601
+Width: 682
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+75 395 m 1,0,-1
+ 75 569 l 1,1,-1
+ 607 569 l 1,2,-1
+ 607 395 l 1,3,-1
+ 75 395 l 1,0,-1
 EndSplineSet
 EndChar
 EndChars
