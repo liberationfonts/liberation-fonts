@@ -3948,7 +3948,7 @@ WinInfo: 1581 51 17
 BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 0 629248 314624 209749 553984 -1048576 209749 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
-AnchorClass2: "bottom-right" "'mark' Mark Positioning lookup 22-1" "top-right" "'mark' Mark Positioning lookup 22-1" "top" "'mark' Mark Positioning lookup 22-1" "bottom" "'mark' Mark Positioning lookup 22-1" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 0 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 2 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 9 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 10 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-10" "Mark to base attachment lookup 15 subtable" "Anchor-11" "Mark to base attachment lookup 16 subtable" "Anchor-12" "Mark to base attachment lookup 17 subtable" "Anchor-13" "Mark to base attachment lookup 18 subtable"
+AnchorClass2: "bottom-right" "'mark' Mark Positioning lookup 22-1" "top-right" "'mark' Mark Positioning lookup 22-1" "top" "'mark' Mark Positioning lookup 22-1" "bottom" "'mark' Mark Positioning lookup 22-1" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 0 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 2 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 9 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 10 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-10" "Mark to base attachment lookup 15 subtable" "Anchor-11" "Mark to base attachment lookup 16 subtable" "Anchor-12" "Mark to base attachment lookup 17 subtable" "Anchor-13" "Mark to base attachment lookup 18 subtable" "horn" "'mark' Mark Positioning lookup 22-1" 
 BeginChars: 65654 2423
 
 StartChar: .notdef
@@ -7704,6 +7704,8 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 663 -21 basechar 0
 AnchorPoint: "top" 637 1369 basechar 0
+AnchorPoint: "top-right" 1255 1001 basechar 0
+AnchorPoint: "bottom-right" 700 10 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -8459,6 +8461,8 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 647 -1 basechar 0
 AnchorPoint: "top" 635 1339 basechar 0
+AnchorPoint: "top-right" 1270 1001 basechar 0
+AnchorPoint: "horn" 1080 1304 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -8867,6 +8871,7 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 570 -5 basechar 0
 AnchorPoint: "top" 597 1345 basechar 0
+AnchorPoint: "top-right" 1259 1001 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -9209,6 +9214,7 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 611 -18 basechar 0
 AnchorPoint: "top" 602 1374 basechar 0
+AnchorPoint: "horn" 1025 990 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -9296,6 +9302,8 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 611 0 basechar 0
 AnchorPoint: "top" 611 1347 basechar 0
+AnchorPoint: "top-right" 1270 1001 basechar 0
+AnchorPoint: "horn" 1082 1304 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -10526,6 +10534,8 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 616 -23 basechar 0
 AnchorPoint: "top" 660 1095 basechar 0
+AnchorPoint: "top-right" 1218 1001 basechar 0
+AnchorPoint: "bottom-right" 700 10 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -11317,6 +11327,8 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 663 -1 basechar 0
 AnchorPoint: "top" 596 1482 basechar 0
+AnchorPoint: "top-right" 1242 1001 basechar 0
+AnchorPoint: "horn" 1032 1037 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -11706,6 +11718,7 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 595 -426 basechar 0
 AnchorPoint: "top" 615 1103 basechar 0
+AnchorPoint: "top-right" 1133 1001 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -11994,6 +12007,7 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 621 -22 basechar 0
 AnchorPoint: "top" 628 1101 basechar 0
+AnchorPoint: "horn" 965 720 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -12091,6 +12105,8 @@ IUP[y]
 EndTTInstrs
 AnchorPoint: "bottom" 636 -19 basechar 0
 AnchorPoint: "top" 475 1362 basechar 0
+AnchorPoint: "top-right" 1110 1001 basechar 0
+AnchorPoint: "horn" 900 1037 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -13140,6 +13156,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 637 1369 basechar 0
 LayerCount: 2
 Fore
 Refer: 38 67 N 1 0 0 1 0 0 3
@@ -13526,6 +13543,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 660 1095 basechar 0
 LayerCount: 2
 Fore
 Refer: 70 99 N 1 0 0 1 0 0 3
@@ -14138,6 +14156,7 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 616 1420 basechar 0
 LayerCount: 2
 Fore
 Refer: 88 117 N 1 0 0 1 0 0 3
@@ -19867,6 +19886,7 @@ CALL
 SHC[rp1]
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 625 1363 basechar 0
 LayerCount: 2
 Fore
 Refer: 92 121 N 1 0 0 1 0 0 3
@@ -21479,6 +21499,7 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 624 1664 basechar 0
 LayerCount: 2
 Fore
 Refer: 56 85 N 1 0 0 1 0 0 3
@@ -22619,6 +22640,7 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "bottom" 633 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 61 90 N 1 0 0 1 0 0 3
@@ -22651,6 +22673,7 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "bottom" 623 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 93 122 N 1 0 0 1 0 0 3
@@ -24220,6 +24243,8 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top-right" 1255 1001 basechar 0
+AnchorPoint: "bottom" 663 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 38 67 N 1 0 0 1 0 0 3
@@ -24252,6 +24277,8 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top-right" 1218 1001 basechar 0
+AnchorPoint: "bottom" 616 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 70 99 N 1 0 0 1 0 0 3
@@ -37488,6 +37515,7 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 624 1323 basechar 0
 LayerCount: 2
 Fore
 Refer: 72 101 N 1 0 0 1 0 0 3
@@ -38322,6 +38350,7 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 627 1590 basechar 0
 LayerCount: 2
 Fore
 Refer: 44 73 N 1 0 0 1 0 0 3
@@ -38355,6 +38384,7 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 652 1323 basechar 0
 LayerCount: 2
 Fore
 Refer: 212 305 N 1 0 0 1 0 0 3
@@ -39024,6 +39054,7 @@ SVTCA[y-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 638 1323 basechar 0
 LayerCount: 2
 Fore
 Refer: 82 111 N 1 0 0 1 0 0 3
@@ -55189,6 +55220,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 623 1346 basechar 0
 LayerCount: 2
 Fore
 Refer: 36 65 N 1 0 0 1 0 0 3
@@ -55214,6 +55246,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 606 1104 basechar 0
 LayerCount: 2
 Fore
 Refer: 68 97 N 1 0 0 1 0 0 3
@@ -56694,6 +56727,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 625 1371 basechar 0
 LayerCount: 2
 Fore
 Refer: 50 79 N 1 0 0 1 0 0 3
@@ -56718,6 +56752,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 638 1098 basechar 0
 LayerCount: 2
 Fore
 Refer: 82 111 N 1 0 0 1 0 0 3
@@ -57488,6 +57523,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 624 1349 basechar 0
 LayerCount: 2
 Fore
 Refer: 56 85 N 1 0 0 1 0 0 3
@@ -57513,6 +57549,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 616 1080 basechar 0
 LayerCount: 2
 Fore
 Refer: 88 117 N 1 0 0 1 0 0 3
@@ -85994,6 +86031,7 @@ SHP[rp2]
 IUP[x]
 IUP[y]
 EndTTInstrs
+AnchorPoint: "top" 2 1056 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -86439,6 +86477,7 @@ SHP[rp1]
 IUP[x]
 IUP[y]
 EndTTInstrs
+AnchorPoint: "top-right" 92 1001 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -86724,6 +86763,7 @@ SHP[rp1]
 IUP[x]
 IUP[y]
 EndTTInstrs
+AnchorPoint: "horn" 120 1045 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -87176,6 +87216,7 @@ SHP[rp1]
 IUP[x]
 IUP[y]
 EndTTInstrs
+AnchorPoint: "bottom" 0 56 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -87238,6 +87279,7 @@ SHP[rp1]
 IUP[x]
 IUP[y]
 EndTTInstrs
+AnchorPoint: "bottom" 0 0 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -87320,6 +87362,7 @@ SHP[rp1]
 IUP[x]
 IUP[y]
 EndTTInstrs
+AnchorPoint: "bottom" 0 0 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -111073,6 +111116,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 635 1339 basechar 0
 LayerCount: 2
 Fore
 Refer: 46 75 N 1 0 0 1 0 0 3
@@ -111098,6 +111142,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 596 1482 basechar 0
 LayerCount: 2
 Fore
 Refer: 78 107 N 1 0 0 1 0 0 3
@@ -112634,6 +112679,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 602 1374 basechar 0
 LayerCount: 2
 Fore
 Refer: 54 83 N 1 0 0 1 0 0 3
@@ -112658,6 +112704,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 628 1101 basechar 0
 LayerCount: 2
 Fore
 Refer: 86 115 N 1 0 0 1 0 0 3
@@ -112934,6 +112981,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 611 1347 basechar 0
 LayerCount: 2
 Fore
 Refer: 55 84 N 1 0 0 1 0 0 3
@@ -112959,6 +113007,7 @@ SVTCA[x-axis]
 CALL
 SHC[rp1]
 EndTTInstrs
+AnchorPoint: "top" 475 1362 basechar 0
 LayerCount: 2
 Fore
 Refer: 87 116 N 1 0 0 1 0 0 3
