@@ -3941,7 +3941,7 @@ Grid
  218.166666667 818.333333333 207 764 207 696 c 0
 EndSplineSet
 AnchorClass2: "bottom-right" "'mark' Mark Positioning lookup 25-1" "top-right" "'mark' Mark Positioning lookup 25-1" "top" "'mark' Mark Positioning lookup 25-1" "bottom" "'mark' Mark Positioning lookup 25-1" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 0 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 2 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 10 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 12 subtable" "Anchor-10" "Mark to base attachment lookup 18 subtable" "Anchor-11" "Mark to base attachment lookup 19 subtable" "Anchor-12" "Mark to base attachment lookup 20 subtable" "Anchor-13" "Mark to base attachment lookup 21 subtable"
-BeginChars: 65818 2604
+BeginChars: 65818 2605
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -194984,6 +194984,55 @@ SplineSet
  340.200195312 924.599609375 340.200195312 924.599609375 384.599609375 924.599609375 c 4,35,36
  430.799804688 924.599609375 430.799804688 924.599609375 494.400390625 948 c 5,37,38
  501.599609375 1006.20019531 501.599609375 1006.20019531 501.599609375 1066.79980469 c 4,26,27
+EndSplineSet
+EndChar
+
+StartChar: uni20BD
+Encoding: 8381 8381 2604
+Width: 1361
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+148 276 m 1
+ 168 386 l 1
+ 333 386 l 1
+ 357 526 l 1
+ 192 526 l 1
+ 212 636 l 1
+ 377 636 l 1
+ 484 1242 l 1
+ 316 1268 l 1
+ 328 1341 l 1
+ 859 1341 l 2
+ 1114 1341 1114 1341 1244 1251 c 0
+ 1374 1161 1374 1161 1374 983 c 0
+ 1374 766 1374 766 1225 646 c 0
+ 1076 526 1076 526 797 526 c 2
+ 654 526 l 1
+ 629 386 l 1
+ 959 386 l 1
+ 939 276 l 1
+ 609 276 l 1
+ 578 100 l 1
+ 797 73 l 1
+ 786 0 l 1
+ 109 0 l 1
+ 120 73 l 1
+ 282 100 l 1
+ 313 276 l 1
+ 148 276 l 1
+753 636 m 2
+ 906 636 906 636 994 728 c 0
+ 1081 819 1081 819 1081 976 c 0,0,0
+ 1081 978 1081 978 1081 980 c 0
+ 1080 1100 1080 1100 1022 1165 c 0
+ 964 1230 964 1230 848 1230 c 2
+ 779 1230 l 1
+ 674 636 l 1
+ 693 636 l 1
+ 753 636 l 2
 EndSplineSet
 EndChar
 EndChars

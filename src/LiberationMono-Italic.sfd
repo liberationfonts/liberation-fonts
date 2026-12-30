@@ -4127,7 +4127,7 @@ BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 -562637 629248 314624 209749 553984 -1048576 209749 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
 AnchorClass2: "bottom-right" "'mark' Mark Positioning lookup 22-1" "top-right" "'mark' Mark Positioning lookup 22-1" "bottom" "'mark' Mark Positioning lookup 22-1" "top" "'mark' Mark Positioning lookup 22-1" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 0 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 2 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 9 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 10 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-10" "Mark to base attachment lookup 15 subtable" "Anchor-11" "Mark to base attachment lookup 16 subtable" "Anchor-12" "Mark to base attachment lookup 17 subtable" "Anchor-13" "Mark to base attachment lookup 18 subtable"
-BeginChars: 65656 2425
+BeginChars: 65656 2426
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -127403,6 +127403,50 @@ SplineSet
  764 955.799804688 764 955.799804688 815 984.299804688 c 132,-1,39
  866 1012.79980469 866 1012.79980469 893.599609375 1059 c 132,-1,40
  921.200195312 1105.20019531 921.200195312 1105.20019531 921.200195312 1176 c 4,27,28
+EndSplineSet
+EndChar
+
+StartChar: uni20BD
+Encoding: 8381 8381 2425
+Width: 1229
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+12 230 m 1
+ 37 362 l 1
+ 177 362 l 1
+ 207 514 l 1
+ 67 514 l 1
+ 96 665 l 1
+ 236 665 l 1
+ 369 1349 l 1
+ 829 1349 l 2
+ 832 1349 832 1349 834 1349 c 0,0,0
+ 1038 1349 1038 1349 1147 1268 c 0
+ 1257 1186 1257 1186 1257 1035 c 0
+ 1256 899 1256 899 1182 776 c 0
+ 1108 654 1108 654 976 584 c 0
+ 844 514 844 514 679 514 c 2
+ 398 514 l 1
+ 368 362 l 1
+ 698 362 l 1
+ 673 230 l 1
+ 343 230 l 1
+ 298 0 l 1
+ 107 0 l 1
+ 152 230 l 1
+ 12 230 l 1
+1061 1002 m 0
+ 1061 1196 1061 1196 776 1196 c 2
+ 530 1196 l 1
+ 427 665 l 1
+ 681 665 l 2
+ 794 665 794 665 882 709 c 0
+ 970 753 970 753 1016 833 c 0
+ 1061 911 1061 911 1061 998 c 0,0,0
+ 1061 1000 1061 1000 1061 1002 c 0
 EndSplineSet
 EndChar
 EndChars
