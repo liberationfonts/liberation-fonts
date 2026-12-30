@@ -3756,7 +3756,7 @@ Grid
  -3632.74316406 34.7158203125 -3617.11230469 118.381835938 -3617.11230469 231.217773438 c 0
 EndSplineSet
 AnchorClass2: "Anchor24" "mkmkMarktoMarklookup28 subtable" "Anchor23" "mkmkMarktoMarklookup27 subtable" "Anchor22" "Marktobaseattachmentlookup26 subtable" "Anchor21" "markMarkPositioninglookup25 subtable" "Anchor20" "markMarkPositioninglookup24 subtable" "Anchor19" "markMarkPositioninglookup23 subtable" "Anchor18" "markMarkPositioninglookup23 subtable" "Anchor17" "markMarkPositioninglookup22 subtable" "Anchor16" "markMarkPositioninglookup22 subtable" "Anchor15" "markMarkPositioninglookup21 subtable" "Anchor14" "markMarkPositioninglookup20 subtable" "Anchor13" "markMarkPositioninglookup19 subtable" "Anchor12" "markMarkPositioninglookup18 subtable" "Anchor11" "markMarkPositioninglookup18 subtable" "Anchor10" "markMarkPositioninglookup18 subtable" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 12 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 13 subtable" "Anchor-25" "Mark to base attachment lookup 30 subtable" "Anchor-26" "Mark to base attachment lookup 31 subtable" "Anchor-27" "Mark to base attachment lookup 32 subtable" "Anchor-28" "Mark to base attachment lookup 33 subtable"
-BeginChars: 65829 2620
+BeginChars: 65829 2621
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -196795,6 +196795,44 @@ SplineSet
  481 884 481 884 523 904 c 4,28,29
  614 948 614 948 614 1046.5 c 132,-1,21
  614 1145 614 1145 564.5 1205 c 132,-1,22
+EndSplineSet
+EndChar
+
+StartChar: uni20BD
+Encoding: 8381 8381 2620
+Width: 1476
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+103 255 m 1
+ 103 387 l 1
+ 278 387 l 1
+ 278 549 l 1
+ 103 549 l 1
+ 103 700 l 1
+ 278 700 l 1
+ 278 1409 l 1
+ 871 1409 l 2
+ 1108 1409 1108 1409 1238 1298 c 0
+ 1368 1187 1368 1187 1368 985 c 0
+ 1368 785 1368 785 1238 667 c 0
+ 1108 549 1108 549 883 549 c 2
+ 469 549 l 1
+ 469 387 l 1
+ 884 387 l 1
+ 884 255 l 1
+ 469 255 l 1
+ 469 0 l 1
+ 278 0 l 1
+ 278 255 l 1
+ 103 255 l 1
+1176 983 m 0
+ 1176 1256 1176 1256 848 1256 c 2
+ 469 1256 l 1
+ 469 700 l 1
+ 856 700 l 2
+ 1176 700 1176 700 1176 983 c 0
 EndSplineSet
 EndChar
 EndChars

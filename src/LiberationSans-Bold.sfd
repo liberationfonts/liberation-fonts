@@ -3970,7 +3970,7 @@ Grid
  -5666.61328125 36.98046875 -5637.43847656 45.15234375 -5617.81542969 61.4560546875 c 0
 EndSplineSet
 AnchorClass2: "Anchor23" "mkmkMarktoMarklookup27 subtable" "Anchor22" "mkmkMarktoMarklookup26 subtable" "Anchor21" "markMarkPositioninglookup25 subtable" "Anchor20" "markMarkPositioninglookup24 subtable" "Anchor19" "markMarkPositioninglookup23 subtable" "Anchor18" "markMarkPositioninglookup23 subtable" "Anchor17" "markMarkPositioninglookup22 subtable" "Anchor16" "markMarkPositioninglookup22 subtable" "Anchor15" "markMarkPositioninglookup21 subtable" "Anchor14" "markMarkPositioninglookup20 subtable" "Anchor13" "markMarkPositioninglookup19 subtable" "Anchor12" "markMarkPositioninglookup18 subtable" "Anchor11" "markMarkPositioninglookup18 subtable" "Anchor10" "markMarkPositioninglookup18 subtable" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 12 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 13 subtable" "Anchor-24" "Mark to base attachment lookup 29 subtable" "Anchor-25" "Mark to base attachment lookup 30 subtable" "Anchor-26" "Mark to base attachment lookup 31 subtable" "Anchor-27" "Mark to base attachment lookup 32 subtable"
-BeginChars: 65829 2620
+BeginChars: 65829 2621
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -199829,6 +199829,46 @@ SplineSet
  542 866 542 866 583.5 897 c 132,-1,29
  625 928 625 928 625 986 c 132,-1,30
  625 1044 625 1044 584 1084 c 4,22,23
+EndSplineSet
+EndChar
+
+StartChar: uni20BD
+Encoding: 8381 8381 2620
+Width: 1466
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+82 180 m 1
+ 82 337 l 1
+ 237 337 l 1
+ 237 496 l 1
+ 82 496 l 1
+ 82 723 l 1
+ 237 723 l 1
+ 237 1409 l 1
+ 870 1409 l 2
+ 1124 1408 1124 1408 1260 1292 c 0
+ 1396 1176 1396 1176 1396 963 c 0
+ 1396 827 1396 827 1334 720 c 0
+ 1272 612 1272 612 1156 554 c 0
+ 1040 496 1040 496 882 496 c 2
+ 532 496 l 1
+ 532 337 l 1
+ 927 337 l 1
+ 927 180 l 1
+ 532 180 l 1
+ 532 0 l 1
+ 237 0 l 1
+ 237 180 l 1
+ 82 180 l 1
+1099 958 m 0
+ 1099 1180 1099 1180 837 1180 c 2
+ 532 1180 l 1
+ 532 723 l 1
+ 845 723 l 2
+ 967 724 967 724 1033 784 c 0
+ 1099 844 1099 844 1099 958 c 0
 EndSplineSet
 EndChar
 EndChars

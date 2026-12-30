@@ -4055,7 +4055,7 @@ Grid
  -4580.13867188 -146.625976562 -4541.1953125 -163.102539062 -4490.97558594 -163.102539062 c 0
 EndSplineSet
 AnchorClass2: "Anchor23" "mkmkMarktoMarklookup27 subtable" "Anchor22" "mkmkMarktoMarklookup26 subtable" "Anchor21" "markMarkPositioninglookup25 subtable" "Anchor20" "markMarkPositioninglookup24 subtable" "Anchor19" "markMarkPositioninglookup23 subtable" "Anchor18" "markMarkPositioninglookup23 subtable" "Anchor17" "markMarkPositioninglookup22 subtable" "Anchor16" "markMarkPositioninglookup22 subtable" "Anchor15" "markMarkPositioninglookup21 subtable" "Anchor14" "markMarkPositioninglookup20 subtable" "Anchor13" "markMarkPositioninglookup19 subtable" "Anchor12" "markMarkPositioninglookup18 subtable" "Anchor11" "markMarkPositioninglookup18 subtable" "Anchor10" "markMarkPositioninglookup18 subtable" "Anchor-0" "'mark' Mark Positioning in Hebrew lookup 1 subtable" "Anchor-1" "'mark' Mark Positioning in Hebrew lookup 3 subtable" "Anchor-2" "'mark' Mark Positioning in Hebrew lookup 4 subtable" "Anchor-3" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-4" "'mark' Mark Positioning in Hebrew lookup 5 subtable" "Anchor-5" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-6" "'mark' Mark Positioning in Hebrew lookup 6 subtable" "Anchor-7" "'mark' Mark Positioning in Hebrew lookup 11 subtable" "Anchor-8" "'mark' Mark Positioning in Hebrew lookup 12 subtable" "Anchor-9" "'mark' Mark Positioning in Hebrew lookup 13 subtable" "Anchor-24" "Mark to base attachment lookup 29 subtable" "Anchor-25" "Mark to base attachment lookup 30 subtable" "Anchor-26" "Mark to base attachment lookup 31 subtable" "Anchor-27" "Mark to base attachment lookup 32 subtable"
-BeginChars: 65831 2622
+BeginChars: 65831 2623
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -194184,6 +194184,47 @@ SplineSet
  373 901 373 901 443.5 901 c 132,-1,32
  514 901 514 901 571.5 933.5 c 132,-1,23
  629 966 629 966 659 1020 c 132,-1,24
+EndSplineSet
+EndChar
+
+StartChar: uni20BD
+Encoding: 8381 8381 2622
+Width: 1476
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+47 255 m 1
+ 73 387 l 1
+ 248 387 l 1
+ 279 549 l 1
+ 104 549 l 1
+ 134 700 l 1
+ 309 700 l 1
+ 446 1409 l 1
+ 962 1409 l 2
+ 1193 1409 1193 1409 1328 1305 c 0
+ 1463 1201 1463 1201 1463 1020 c 0
+ 1462 800 1462 800 1310 674 c 0
+ 1159 549 1159 549 898 549 c 0,0,0
+ 896 549 896 549 894 549 c 2
+ 470 549 l 1
+ 439 387 l 1
+ 854 387 l 1
+ 828 255 l 1
+ 413 255 l 1
+ 364 0 l 1
+ 173 0 l 1
+ 222 255 l 1
+ 47 255 l 1
+500 700 m 1
+ 887 700 l 2
+ 1269 700 1269 700 1269 1011 c 0
+ 1269 1130 1269 1130 1190 1193 c 0
+ 1111 1256 1111 1256 957 1256 c 2
+ 608 1256 l 1
+ 500 700 l 1
 EndSplineSet
 EndChar
 EndChars
